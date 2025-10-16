@@ -1,0 +1,14 @@
+/Users/jeniston/Development/VS_Code/c#/prg3/generics/obj/Debug/net9.0/generics.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeniston/Development/VS_Code/c#/prg3/generics/obj/Debug/net9.0/generics.AssemblyInfoInputs.cache
+/Users/jeniston/Development/VS_Code/c#/prg3/generics/obj/Debug/net9.0/generics.AssemblyInfo.cs
+/Users/jeniston/Development/VS_Code/c#/prg3/generics/obj/Debug/net9.0/generics.csproj.CoreCompileInputs.cache
+/Users/jeniston/Development/VS_Code/c#/prg3/generics/bin/Debug/net9.0/generics
+/Users/jeniston/Development/VS_Code/c#/prg3/generics/bin/Debug/net9.0/generics.deps.json
+/Users/jeniston/Development/VS_Code/c#/prg3/generics/bin/Debug/net9.0/generics.runtimeconfig.json
+/Users/jeniston/Development/VS_Code/c#/prg3/generics/bin/Debug/net9.0/generics.dll
+/Users/jeniston/Development/VS_Code/c#/prg3/generics/bin/Debug/net9.0/generics.pdb
+/Users/jeniston/Development/VS_Code/c#/prg3/generics/obj/Debug/net9.0/generics.dll
+/Users/jeniston/Development/VS_Code/c#/prg3/generics/obj/Debug/net9.0/refint/generics.dll
+/Users/jeniston/Development/VS_Code/c#/prg3/generics/obj/Debug/net9.0/generics.pdb
+/Users/jeniston/Development/VS_Code/c#/prg3/generics/obj/Debug/net9.0/generics.genruntimeconfig.cache
+/Users/jeniston/Development/VS_Code/c#/prg3/generics/obj/Debug/net9.0/ref/generics.dll

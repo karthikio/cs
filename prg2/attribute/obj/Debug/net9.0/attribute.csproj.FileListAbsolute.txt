@@ -1,0 +1,14 @@
+/Users/jeniston/Development/VS_Code/c#/prg2/attribute/bin/Debug/net9.0/attribute
+/Users/jeniston/Development/VS_Code/c#/prg2/attribute/bin/Debug/net9.0/attribute.deps.json
+/Users/jeniston/Development/VS_Code/c#/prg2/attribute/bin/Debug/net9.0/attribute.runtimeconfig.json
+/Users/jeniston/Development/VS_Code/c#/prg2/attribute/bin/Debug/net9.0/attribute.dll
+/Users/jeniston/Development/VS_Code/c#/prg2/attribute/bin/Debug/net9.0/attribute.pdb
+/Users/jeniston/Development/VS_Code/c#/prg2/attribute/obj/Debug/net9.0/attribute.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeniston/Development/VS_Code/c#/prg2/attribute/obj/Debug/net9.0/attribute.AssemblyInfoInputs.cache
+/Users/jeniston/Development/VS_Code/c#/prg2/attribute/obj/Debug/net9.0/attribute.AssemblyInfo.cs
+/Users/jeniston/Development/VS_Code/c#/prg2/attribute/obj/Debug/net9.0/attribute.csproj.CoreCompileInputs.cache
+/Users/jeniston/Development/VS_Code/c#/prg2/attribute/obj/Debug/net9.0/attribute.dll
+/Users/jeniston/Development/VS_Code/c#/prg2/attribute/obj/Debug/net9.0/refint/attribute.dll
+/Users/jeniston/Development/VS_Code/c#/prg2/attribute/obj/Debug/net9.0/attribute.pdb
+/Users/jeniston/Development/VS_Code/c#/prg2/attribute/obj/Debug/net9.0/attribute.genruntimeconfig.cache
+/Users/jeniston/Development/VS_Code/c#/prg2/attribute/obj/Debug/net9.0/ref/attribute.dll

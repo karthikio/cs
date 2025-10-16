@@ -1,0 +1,14 @@
+/Users/jeniston/Development/VS_Code/c#/prg1/twoBinding/bin/Debug/net9.0/twoBinding
+/Users/jeniston/Development/VS_Code/c#/prg1/twoBinding/bin/Debug/net9.0/twoBinding.deps.json
+/Users/jeniston/Development/VS_Code/c#/prg1/twoBinding/bin/Debug/net9.0/twoBinding.runtimeconfig.json
+/Users/jeniston/Development/VS_Code/c#/prg1/twoBinding/bin/Debug/net9.0/twoBinding.dll
+/Users/jeniston/Development/VS_Code/c#/prg1/twoBinding/bin/Debug/net9.0/twoBinding.pdb
+/Users/jeniston/Development/VS_Code/c#/prg1/twoBinding/obj/Debug/net9.0/twoBinding.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeniston/Development/VS_Code/c#/prg1/twoBinding/obj/Debug/net9.0/twoBinding.AssemblyInfoInputs.cache
+/Users/jeniston/Development/VS_Code/c#/prg1/twoBinding/obj/Debug/net9.0/twoBinding.AssemblyInfo.cs
+/Users/jeniston/Development/VS_Code/c#/prg1/twoBinding/obj/Debug/net9.0/twoBinding.csproj.CoreCompileInputs.cache
+/Users/jeniston/Development/VS_Code/c#/prg1/twoBinding/obj/Debug/net9.0/twoBinding.dll
+/Users/jeniston/Development/VS_Code/c#/prg1/twoBinding/obj/Debug/net9.0/refint/twoBinding.dll
+/Users/jeniston/Development/VS_Code/c#/prg1/twoBinding/obj/Debug/net9.0/twoBinding.pdb
+/Users/jeniston/Development/VS_Code/c#/prg1/twoBinding/obj/Debug/net9.0/twoBinding.genruntimeconfig.cache
+/Users/jeniston/Development/VS_Code/c#/prg1/twoBinding/obj/Debug/net9.0/ref/twoBinding.dll
